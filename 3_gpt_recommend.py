@@ -10,7 +10,7 @@
 # never sent again, so a rerun never changes a recommendation. Then gpt_recommendation, gpt_value and agree
 # are filled in filled_by_hand/decisions.csv (the decision and value columns are never touched).
 #
-# Run: python 3_gpt_recommend.py   (needs OPENROUTER_API_KEY in the environment). Rerun it after you
+# Run: python 3_gpt_recommend.py   (needs OPENROUTER_API_KEY in the environment). Rerun it after I
 # edit decisions.csv to update agree; with every case already answered, it sends nothing.
 
 import contextlib

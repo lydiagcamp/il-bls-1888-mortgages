@@ -619,7 +619,7 @@ DECISIONS = HAND / "decisions.csv"
 
 def read_decisions():
     """Read decisions.csv. Returns the table and final_value: cell -> corrected text, from the auto cases and the
-    rows you marked correct (value blank = proposed). Cells not in final_value keep their printed value."""
+    rows I marked correct (value blank = proposed). Cells not in final_value keep their printed value."""
     decisions = pd.read_csv(DECISIONS, dtype=str, keep_default_na=False)
     decisions["decision"] = decisions["decision"].str.strip().str.lower()
     bad = decisions[~decisions["decision"].isin(["", "correct", "keep"])]
