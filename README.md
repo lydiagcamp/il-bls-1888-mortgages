@@ -10,6 +10,18 @@ transcriptions and the decisions in `filled_by_hand/decisions.csv`.
 
 The rules for every decision are in [`DECISION_RULES.md`](DECISION_RULES.md).
 
+## Authorship and use of AI
+
+- **Design.** The author designed the research, the checks and the decision rules.
+- **Transcriptions.** The tables were transcribed with an LLM (Claude Opus 5.5, Anthropic), which read the figures from
+  high-resolution page images. The author checked a random sample of 100 cells against the scan (step 1).
+- **Code.** Most of the code was written with Claude Code (Claude Opus 5.5, Anthropic), following the author's
+  instructions. The author reviewed the code and its output.
+- **Decisions.** Everything a person filled in is the author's. This includes every `decision` and `value` in
+  `filled_by_hand/decisions.csv`, made against the scan, and every reading in `filled_by_hand/spot_check_sample.csv`.
+- **GPT.** GPT-5.2 (OpenAI) only made recommendations. Its answers are kept in separate columns, and the final call
+  on each case was the author's.
+
 ## The steps
 
 | Step | File | What it does | Writes |
