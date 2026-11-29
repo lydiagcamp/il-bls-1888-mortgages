@@ -8,8 +8,6 @@ This folder uses those checks to find misprints. Clear-cut ones are corrected au
 decided by a person, against the scan, with an LLM's recommendation. Every final value can be rebuilt from the
 transcriptions and the decisions in `filled_by_hand/decisions.csv`.
 
-The rules for every decision are in [`DECISION_RULES.md`](DECISION_RULES.md).
-
 ## Authorship and use of AI
 
 - **Design.** The author designed the research, the checks and the decision rules.
@@ -47,7 +45,7 @@ proposed decisions. Each part is explained in comments there.
   - `spot_check_sample.csv`: for each sampled cell, `your_reading` (`TRUE`/`FALSE`, or what the scan shows) and
     `comment`. `printed_row` is the row label to read on the page.
   - `counties.csv`: the 102 counties, in the Report's order.
-  - `s_county_relabel.csv`: the S-county label shift in Tables IX and XV (rule R7).
+  - `s_county_relabel.csv`: the S-county label shift in Tables IX and XV.
 - `generated/`: what the code writes. It can be rebuilt by running the steps again.
   - `il_bls_values.csv`: the final values, one row per county and year.
   - `footnotes.csv`: the Report's own footnotes (fires, estimated counties, single large mortgages), one row per
@@ -57,7 +55,7 @@ proposed decisions. Each part is explained in comments there.
 ## Results (November 29, 2026)
 
 - **Spot check.** All 100 randomly sampled panel cells match the scan. For Saline 1870 (Table XV), the value is
-  printed on the row labeled "St. Clair" (the S-county label shift, rule R7), which the build corrects.
+  printed on the row labeled "St. Clair" (the S-county label shift), which the build corrects.
 - **Checked cells.** 8,903 of the 9,722 panel cells (91.6%) are covered by at least one check.
 - **Candidate errors.** There are 91 candidate errors, which is 1.02% of the checked cells.
 - **Corrected automatically (35).**
