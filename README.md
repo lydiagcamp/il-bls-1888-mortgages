@@ -2,11 +2,11 @@
 
 The Illinois Bureau of Labor Statistics, *Fifth Biennial Report* (1888), prints county tables of the real estate and
 chattel mortgages recorded in 1870, 1880 and 1887, for all 102 Illinois counties. These tables were transcribed
-exactly as printed (`transcriptions/`). The Report prints many of its numbers more than once and in ways that must
+exactly as printed (`data/transcriptions/`). The Report prints many of its numbers more than once and in ways that must
 agree: rows that add up, counts × average terms, averages computed from totals, comparison tables, State totals.
 This folder uses those checks to find misprints. Clear-cut ones are corrected automatically, and the rest were
 decided by a person, against the scan, with an LLM's recommendation. Every final value can be rebuilt from the
-transcriptions and the decisions in `filled_by_hand/decisions.csv`.
+transcriptions and the decisions in `data/filled_by_hand/decisions.csv`.
 
 ## Authorship and use of AI
 
@@ -14,7 +14,7 @@ transcriptions and the decisions in `filled_by_hand/decisions.csv`.
 - **Transcriptions.** The tables were transcribed with an LLM (Claude Opus 5.5, Anthropic), which read the figures from
   high-resolution page images. The author checked a random sample of 100 cells against the scan (step 1).
 - **Decisions.** Everything a person filled in is the author's. This includes every `decision` and `value` in
-  `filled_by_hand/decisions.csv`, made against the scan, and every reading in `filled_by_hand/spot_check_sample.csv`.
+  `data/filled_by_hand/decisions.csv`, made against the scan, and every reading in `data/filled_by_hand/spot_check_sample.csv`.
 - **GPT.** GPT-5.2 (OpenAI) only made recommendations. Its answers are kept in separate columns, and the final call
   on each case was the author's.
 - **Code.** Most of the code was written with Claude Code (Claude Opus 5.5, Anthropic), following the author's
@@ -24,18 +24,19 @@ transcriptions and the decisions in `filled_by_hand/decisions.csv`.
 
 | Step | File | What it does | Writes |
 |---|---|---|---|
-| 1 | `1_spot_check.ipynb` | Draws 100 random panel cells to read against the scan | `filled_by_hand/spot_check_sample.csv` |
-| 2 | `2_find_errors.ipynb` | Runs every check, finds the candidate errors, corrects the clear-cut ones and lists the rest for review | `filled_by_hand/decisions.csv` |
-| 3 | `3_gpt_recommend.py` | Asks GPT-5.2 for a recommendation (keep or correct, and to what) on each review case | `generated/gpt_recommendations.csv`, and the GPT columns of `decisions.csv` |
-| 4 | `4_build_values.ipynb` | Builds the final values from the printed numbers and the decisions, and lists the Report's footnotes | `generated/il_bls_values.csv`, `generated/footnotes.csv` |
+| 1 | `code/1_spot_check.ipynb` | Draws 100 random panel cells to read against the scan | `data/filled_by_hand/spot_check_sample.csv` |
+| 2 | `code/2_find_errors.ipynb` | Runs every check, finds the candidate errors, corrects the clear-cut ones and lists the rest for review | `data/filled_by_hand/decisions.csv` |
+| 3 | `code/3_gpt_recommend.py` | Asks GPT-5.2 for a recommendation (keep or correct, and to what) on each review case | `data/generated/gpt_recommendations.csv`, and the GPT columns of `decisions.csv` |
+| 4 | `code/4_build_values.ipynb` | Builds the final values from the printed numbers and the decisions, and lists the Report's footnotes | `data/generated/il_bls_values.csv`, `data/generated/footnotes.csv` |
 
 ## The files
 
-- `transcriptions/`: one file per printed table, typed in exactly as printed. The first lines give the Report's
+- `code/`: the four steps, and `bls_checks.py`, which they all use.
+- `data/transcriptions/`: one file per printed table, typed in exactly as printed. The first lines give the Report's
   page; lines starting with `#` are reading notes, footnotes and checks.
-- `report/illinoisbls.pdf`: the scan of the Report (HathiTrust, digitized by Google, public domain:
+- `data/report/illinoisbls.pdf`: the scan of the Report (HathiTrust, digitized by Google, public domain:
   <https://hdl.handle.net/2027/mdp.39015005666956>).
-- `filled_by_hand/`: what a person filled in. No step overwrites it.
+- `data/filled_by_hand/`: what a person filled in. No step overwrites it.
   - `decisions.csv`: for each review case, `decision` (`correct` or `keep`) and `value` (blank = the proposed
     value). The evidence, the PDF page and GPT's recommendation are in the other columns. This is the only file of
     decisions: no final value differs from the printed one unless an `auto` case or a `correct` row here changes it.
@@ -43,7 +44,7 @@ transcriptions and the decisions in `filled_by_hand/decisions.csv`.
     `comment`. `printed_row` is the row label to read on the page.
   - `counties.csv`: the 102 counties, in the Report's order.
   - `s_county_relabel.csv`: the S-county label shift in Tables IX and XV.
-- `generated/`: what the code writes. It can be rebuilt by running the steps again.
+- `data/generated/`: what the code writes. It can be rebuilt by running the steps again.
   - `il_bls_values.csv`: the final values, one row per county and year.
   - `footnotes.csv`: the Report's own footnotes (fires, estimated counties, single large mortgages), one row per
     county, year and table.
@@ -65,7 +66,7 @@ transcriptions and the decisions in `filled_by_hand/decisions.csv`.
 
 ## Every step can be rerun safely:
 
-- The files in `filled_by_hand/` are never overwritten.
+- The files in `data/filled_by_hand/` are never overwritten.
 - Step 3 sends GPT only the cases it has not answered yet. A model's answers can change from one request to the
   next, so the saved answers are the record. With every case answered, step 3 makes no requests, and only then
   does it run without an `OPENROUTER_API_KEY`.

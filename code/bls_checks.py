@@ -16,7 +16,7 @@ Nothing here writes a file.
 # ====================================================================================================
 #
 # Everything is found relative to this file, so it works no matter where it is run from. The transcriptions are in
-# transcriptions/ next to this file (the public repo) or, inside the debt_mobilization project, in its data folder.
+# data/transcriptions/ (the public repo) or, inside the debt_mobilization project, in its data folder.
 
 import csv  # reading and writing .csv files
 import re  # searching text (for page numbers in the file headers)
@@ -24,12 +24,12 @@ from pathlib import Path  # locating files
 
 import pandas as pd  # tables (like a data frame in R)
 
-OUT = Path(__file__).resolve().parent  # this folder
-TRANS = OUT / "transcriptions"  # the printed numbers
+OUT = Path(__file__).resolve().parents[1]  # the folder above code/
+TRANS = OUT / "data/transcriptions"  # the printed numbers
 if not TRANS.exists():
     TRANS = OUT.parents[2] / "data/1_raw/impersonality/transcriptions"
-HAND = OUT / "filled_by_hand"  # files filled in by hand: decisions.csv, spot_check_sample.csv, the county lists
-GENERATED = OUT / "generated"  # files the code writes: GPT answers, the final values, the footnotes
+HAND = OUT / "data/filled_by_hand"  # files filled in by hand: decisions.csv, spot_check_sample.csv, the county lists
+GENERATED = OUT / "data/generated"  # files the code writes: GPT answers, the final values, the footnotes
 
 
 # ====================================================================================================

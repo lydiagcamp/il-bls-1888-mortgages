@@ -6,9 +6,9 @@
 # other checks on those cells, and recommends "keep" or "correct" with a value. It never sees the
 # decisions in decisions.csv.
 #
-# The answers go to generated/gpt_recommendations.csv, one row per case. A case already in that file is
+# The answers go to data/generated/gpt_recommendations.csv, one row per case. A case already in that file is
 # never sent again, so a rerun never changes a recommendation. Then gpt_recommendation, gpt_value and agree
-# are filled in filled_by_hand/decisions.csv (the decision and value columns are never touched).
+# are filled in data/filled_by_hand/decisions.csv (the decision and value columns are never touched).
 #
 # Run: python 3_gpt_recommend.py   (needs OPENROUTER_API_KEY in the environment). Rerun it after I
 # edit decisions.csv to update agree; with every case already answered, it sends nothing.
