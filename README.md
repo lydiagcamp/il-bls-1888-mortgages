@@ -60,29 +60,12 @@ transcriptions and the decisions in `filled_by_hand/decisions.csv`.
   - 6 are a term or rate that does not fit its own row while every input passes its other checks.
 - **Reviewed by hand (56).**
   - 31 were corrected and 25 kept as printed.
-  - The decision followed GPT's recommendation for 37 of the 56 (66%).
-- **Comparison with an earlier version corrected by hand.** 9,766 of 9,792 panel cells are identical (99.73%).
-  Both correct the same 43 cells, always to the same value; 22 cells are corrected only here and 4 only by hand.
+  - The author followed GPT's recommendations for 37 of the 56 (66%).
 
-## How to run
 
-You need Python 3 with `pandas`, `requests` and `jupyter` (`pip install -r requirements.txt`). Run the steps from
-this folder:
-
-```
-jupyter nbconvert --to notebook --execute --inplace 1_spot_check.ipynb
-jupyter nbconvert --to notebook --execute --inplace 2_find_errors.ipynb
-python 3_gpt_recommend.py
-jupyter nbconvert --to notebook --execute --inplace 4_build_values.ipynb
-```
-
-Every step can be rerun safely:
+## Every step can be rerun safely:
 
 - The files in `filled_by_hand/` are never overwritten.
 - Step 3 sends GPT only the cases it has not answered yet. A model's answers can change from one request to the
   next, so the saved answers are the record. With every case answered, step 3 makes no requests, and only then
   does it run without an `OPENROUTER_API_KEY`.
-
-This folder is part of a larger research project, where the transcriptions and the scan sit in the project's data
-folder and `code/00_run_all.R` runs step 4 before building the rest of the data. After changing `decisions.csv`
-there, rerun `code/00_run_all.R`.
