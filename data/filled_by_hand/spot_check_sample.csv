@@ -1,4 +1,4 @@
-k,year,county,printed_row,file,column,variable,transcribed,checked,pdf_page,your_reading,comment
+k,year,county,printed_row,file,column,variable,transcribed,checked,pdf_page,my_reading,comment
 1,1887,DeWitt,DeWitt,table01_lands_1887.txt,n,lands_flow_n,218,True,PDF 67-68,TRUE,
 45,1887,Iroquois,Iroquois,table01_lands_1887.txt,n,lands_flow_n,572,True,PDF 67-68,TRUE,
 31,1887,Massac,Massac,table01_lands_1887.txt,n,lands_flow_n,111,True,PDF 67-68,TRUE,

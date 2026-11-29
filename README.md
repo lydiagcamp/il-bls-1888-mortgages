@@ -40,7 +40,7 @@ transcriptions and the decisions in `data/filled_by_hand/decisions.csv`.
   - `decisions.csv`: for each review case, `decision` (`correct` or `keep`) and `value` (blank = the proposed
     value). The evidence, the PDF page and GPT's recommendation are in the other columns. This is the only file of
     decisions: no final value differs from the printed one unless an `auto` case or a `correct` row here changes it.
-  - `spot_check_sample.csv`: for each sampled cell, `your_reading` (`TRUE`/`FALSE`, or what the scan shows) and
+  - `spot_check_sample.csv`: for each sampled cell, `my_reading` (`TRUE`/`FALSE`, or what the scan shows) and
     `comment`. `printed_row` is the row label to read on the page.
   - `counties.csv`: the 102 counties, in the Report's order.
   - `s_county_relabel.csv`: the S-county label shift in Tables IX and XV.
