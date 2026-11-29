@@ -29,9 +29,6 @@ transcriptions and the decisions in `filled_by_hand/decisions.csv`.
 | 3 | `3_gpt_recommend.py` | Asks GPT-5.2 for a recommendation (keep or correct, and to what) on each review case | `generated/gpt_recommendations.csv`, and the GPT columns of `decisions.csv` |
 | 4 | `4_build_values.ipynb` | Builds the final values from the printed numbers and the decisions, and lists the Report's footnotes | `generated/il_bls_values.csv`, `generated/footnotes.csv` |
 
-`bls_checks.py` holds the machinery every step uses: reading the files, the checks, the misprint search and the
-proposed decisions. Each part is explained in comments there.
-
 ## The files
 
 - `transcriptions/`: one file per printed table, typed in exactly as printed. The first lines give the Report's
