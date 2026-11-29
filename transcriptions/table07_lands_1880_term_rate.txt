@@ -1,0 +1,110 @@
+# Table VII, Mortgages on Lands, 1880: average term and average rate of interest columns. Fifth Biennial Report, IL BLS (1888), pp. lxxiv-lxxv (PDF 81-82).
+# term = average term in years; rate = average rate as a decimal. Values are strings exactly as printed (".08" = .0800; "1." = 1.000).
+# Rows and county labels follow table07_lands_1880.txt.
+# src: text = PDF text layer, kept only where it matched BOTH implied checks; image = read from the 600-dpi scan.
+# Implied checks: term = existing_principal / amount; rate = existing_interest / existing_principal x 2 (the x 2 is empirical: it reproduces nearly every printed lands/lots rate; the Report does not say why).
+# flag = printed value differs from the implied value by more than rounding (tolerance widens for values printed with fewer decimals, e.g. ".08"). Implied values use the principal corrections applied in build_il_panel.py. Printed value is kept; see note.
+county|term|rate|src|flag|note
+The State|3.547|.0760|image||
+Adams|2.924|.0772|image||
+Alexander|1.947|.08|image||
+Bond|2.424|.0767|text||
+Boone|4.237|.0745|image||
+Brown|3.000|.0796|image||
+Bureau|4.515|.0781|text||
+Calhoun|2.969|.0818|text||
+Carroll|3.638|.0753|text||
+Cass|3.449|.0783|image||
+Champaign|4.003|.0731|text||
+Christian|3.542|.0775|text||
+Clark|2.555|.0781|image||
+Clay|3.468|.0796|image|term vs implied 2.468|
+Clinton|2.904|.0770|image||
+Coles|2.714|.0768|text||
+Cook|3.567|.0688|image||
+Crawford|2.317|.0791|text||
+Cumberland|3.828|.0746|image||
+DeKalb|4.203|.0773|text||
+DeWitt|3.800|.0777|text||
+Douglas|3.496|.0757|text||
+DuPage|3.964|.0719|image||
+Edgar|3.219|.0718|text||
+Edwards|1.915|.0772|text||
+Effingham|3.184|.0735|text||
+Fayette|2.617|.0773|text||
+Ford|4.209|.0745|image||
+Franklin|2.471|.0799|text||
+Fulton|3.255|.0789|text||
+Gallatin|3.890|.0776|text||
+Greene|2.485|.0799|image||
+Grundy|4.452|.0764|text||
+Hamilton|2.688|.0783|text||
+Hancock|3.328|.0757|image||
+Hardin|1.784|.08|image|term vs implied 1.474|
+Henderson|2.764|.0795|text||
+Henry|3.684|.0785|text||
+Iroquois|4.053|.0757|text||
+Jackson|2.542|.0791|image|term vs implied 1.963|
+Jasper|3.985|.0750|text||
+Jefferson|2.252|.0793|image||
+Jersey|3.769|.0790|text||
+Jo Daviess|2.761|.0745|text||
+Johnson|1.414|.0781|image|rate vs implied 0.0790|
+Kane|4.452|.0712|image||
+Kankakee|4.560|.0762|image||
+Kendall|4.880|.0719|image||
+Knox|3.811|.0784|text||
+Lake|3.680|.0691|image||
+LaSalle|4.058|.0776|text||
+Lawrence|2.641|.0766|text||
+Lee|4.458|.0756|text||
+Livingston|4.251|.0759|text||
+Logan|3.828|.0772|text||
+Macon|3.686|.0778|text||
+Macoupin|2.765|.0790|text||
+Madison|3.104|.0773|text||
+Marion|2.995|.0756|text||
+Marshall|3.189|.0779|image||rate printed without leading point
+Mason|3.214|.0798|text||
+Massac|1.725|.0729|image||
+McDonough|3.450|.0794|text||
+McHenry|4.718|.0742|text||
+McLean|3.529|.0769|text||
+Menard|3.486|.0778|text||
+Mercer|2.716|.0794|image||
+Monroe|3.309|.0737|image||
+Montgomery|2.294|.0783|image||
+Morgan|2.854|.0762|text||
+Moultrie|3.607|.0778|text||
+Ogle|4.507|.0756|text||
+Peoria|4.089|.0762|image||
+Perry|2.690|.0796|image||
+Piatt|3.928|.0753|text||
+Pike|2.453|.0796|text||
+Pope|1.566|.0803|image||
+Pulaski|2.604|.0737|image||
+Putnam|3.418|.0783|text||
+Randolph|2.587|.0797|image||
+Richland|2.408|.0788|text||
+Rock Island|4.214|.0782|text||
+Saline|1.446|.0782|image||
+Sangamon|4.075|.0757|text||
+Schuyler|2.0951|.0773|text||
+Scott|1.560|.0787|image||
+Shelby|3.308|.0752|text||
+Stark|3.968|.0797|text||
+St. Clair|2.384|.0745|image||
+Stephenson|3.906|.0765|text||
+Tazewell|3.691|.0766|text||
+Union|2.572|.0768|image||
+Vermilion|2.923|.0741|text||
+Wabash|3.292|.0799|text||
+Warren|3.049|.0802|text||
+Washington|2.890|.0759|image||
+Wayne|3.246|.08|image||
+White|2.207|.0783|text||
+Whiteside|3.926|.0769|image||
+Will|3.843|.0732|text||
+Williamson|1.843|.0803|image||
+Winnebago|5.373|.0724|text||
+Woodford|3.558|.0778|image|rate vs implied 0.0383|rate implies interest 39,373 and principal + 39,373 = printed total 1,051,531; transcribed interest 19,373 is a misread or misprint

@@ -1,0 +1,112 @@
+# Table XXIII, Mortgages Executed to Non-Residents of the State, 1870: mortgages recorded. Fifth Biennial Report, IL BLS (1888), p. cx (Adams-Menard, PDF 117) and p. cxii (Mercer-Woodford and footnotes, PDF 119).
+# Footnote a (Cook, LaSalle; printed 'Cook (1875)', 'LaSalle (1875)'): 'Records of 1870 destroyed by fire.' Figures are for 1875.
+# Footnote b (Cumberland, Hardin, Wayne): 'Records of 1870 and 1880 destroyed by fire.' Blank.
+# Footnote c (Gallatin): 'The records of 1870 so imperfectly kept no transcript could be made.' Blank.
+# CHECK: acres and lots tie exactly to the State row. n sums to 3,801 vs printed State 3,796 (+5); amount sums to 11,145,631 vs 11,145,640 (-9). Every county cell re-read on the scan and matches; no row check exists for 1870, so the printed values are kept.
+# Real estate only (lands and lots combined). Dotted cells ('......') recorded as 0; footnoted cells with no figures left blank (NA).
+# Footnote d (Pope 1870; Pulaski 1870, 1880, 1887): 'No mortgages of this class recorded' -> 0.
+# Re-read 2026-11-27 against 300/600 dpi scans; every county value matches the earlier transcription illinois_transcriptions/t23_assembled.csv.
+county|n|amount|acres|lots
+The State|3796|11145640|456613|1518
+Adams|6|22354|780|7
+Alexander|0|0|0|0
+Bond|6|72400|3673|3
+Boone|22|40247|1847|34
+Brown|1|2000|280|0
+Bureau|25|60592|2951|3
+Calhoun|3|1104|315|0
+Carroll|24|48750|2457|7
+Cass|3|12000|470|0
+Champaign|425|661371|53311|64
+Christian|9|17910|993|0
+Clark|10|11065|810|6
+Clay|9|22683|2168|0
+Clinton|16|24958|1475|14
+Coles|10|43464|1687|0
+Cook|80|2625744|5604|225
+Crawford|1|262|40|0
+Cumberland||||
+DeKalb|73|95222|8932|14
+DeWitt|67|103749|8349|6
+Douglas|33|60772|4766|17
+DuPage|17|28696|912|31
+Edgar|8|9070|1100|1
+Edwards|0|0|0|0
+Effingham|25|29697|3153|1
+Fayette|0|0|0|0
+Ford|74|120576|6187|8
+Franklin|3|1948|283|0
+Fulton|5|8591|440|4
+Gallatin||||
+Greene|1|1000|80|0
+Grundy|44|62290|4859|3
+Hamilton|6|1377|585|0
+Hancock|38|44328|2927|60
+Hardin||||
+Henderson|5|22970|1180|0
+Henry|57|62956|2509|118
+Iroquois|147|290703|25703|12
+Jackson|8|527594|747|9
+Jasper|5|2700|460|0
+Jefferson|25|5314|1120|1
+Jersey|10|33280|1675|0
+Jo Daviess|2|7840|280|2
+Johnson|1|356|100|0
+Kane|27|48372|733|33
+Kankakee|107|189985|15718|19
+Kendall|5|9300|892|0
+Knox|29|64214|2618|13
+Lake|14|39968|520|8
+LaSalle|109|627664|13827|75
+Lawrence|3|2694|380|1
+Lee|91|120317|10965|14
+Livingston|354|458640|46782|40
+Logan|100|195816|14778|12
+Macon|51|110578|6745|24
+Macoupin|28|60811|2874|11
+Madison|41|152970|3607|21
+Marion|15|19484|1350|7
+Marshall|34|67673|4278|3
+Mason|47|108760|9227|0
+Massac|2|30800|80|26
+McDonough|31|54593|2935|2
+McHenry|19|36134|2690|6
+McLean|482|880873|52847|188
+Menard|9|29050|1340|1
+Mercer|6|10675|360|5
+Monroe|11|21719|985|7
+Montgomery|32|63836|2478|12
+Morgan|11|40053|1462|7
+Moultrie|10|16238|1174|0
+Ogle|27|81684|5316|2
+Peoria|36|132849|2719|50
+Perry|3|13400|1040|2
+Piatt|101|270233|20110|4
+Pike|1|11000|200|0
+Pope|0|0|0|0
+Pulaski|0|0|0|0
+Putnam|7|9450|756|2
+Randolph|6|8450|639|0
+Richland|9|16979|1333|25
+Rock Island|50|80930|2569|22
+Saline|0|0|0|0
+Sangamon|27|85983|1956|35
+Schuyler|1|500|0|1
+Scott|2|8500|80|3
+Shelby|8|35655|2448|0
+Stark|31|51273|3125|8
+St. Clair|31|146074|2035|46
+Stephenson|16|39164|1900|11
+Tazewell|86|187155|9773|12
+Union|2|5000|316|0
+Vermilion|85|216997|15178|11
+Wabash|8|10155|160|8
+Warren|6|15851|437|2
+Washington|37|70065|4110|2
+Wayne||||
+White|5|9225|336|1
+Whiteside|37|63300|4830|12
+Will|130|769916|11059|53
+Williamson|0|0|0|0
+Winnebago|20|61858|1004|13
+Woodford|57|94835|6331|8

@@ -1,0 +1,110 @@
+# Table II, Mortgages on Lots, 1887: average term and average rate of interest columns. Fifth Biennial Report, IL BLS (1888), pp. lxii-lxiii (PDF 69-70).
+# term = average term in years; rate = average rate as a decimal. Values are strings exactly as printed (".08" = .0800; "1." = 1.000).
+# Rows and county labels follow table02_lots_1887.txt.
+# src: text = PDF text layer, kept only where it matched BOTH implied checks; image = read from the 600-dpi scan.
+# Implied checks: term = existing_principal / amount; rate = existing_interest / existing_principal x 2 (the x 2 is empirical: it reproduces nearly every printed lands/lots rate; the Report does not say why).
+# flag = printed value differs from the implied value by more than rounding (tolerance widens for values printed with fewer decimals, e.g. ".08"). Implied values use the principal corrections applied in build_il_panel.py. Printed value is kept; see note.
+county|term|rate|src|flag|note
+The State|3.807|.0651|image||
+Adams|2.955|.0657|text||
+Alexander|2.6181|.0739|text||
+Bond|3.051|.0799|image||
+Boone|3.637|.0722|text||
+Brown|2.108|.0731|image|rate vs implied 0.0682|
+Bureau|3.651|.0731|image||
+Calhoun|1.680|.0793|image|rate vs implied 0.0788|
+Carroll|2.134|.0775|image||third rate digit did not print (".07 5"); 7 taken from implied .0775
+Cass|5.525|.0709|text||
+Champaign|3.363|.0698|text||
+Christian|4.556|.0666|text||
+Clark|4.423|.0788|text||
+Clay|2.556|.0797|image||
+Clinton|3.014|.0724|image||
+Coles|3.543|.0774|text||
+Cook|3.882|.0633|text||
+Crawford|3.570|.0794|text||
+Cumberland|2.902|.0798|text||
+DeKalb|3.058|.0737|text||
+DeWitt|2.996|.0779|image||
+Douglas|5.006|.0778|text||
+DuPage|3.182|.0651|text||
+Edgar|2.955|.0777|image||
+Edwards|2.877|.0719|text||
+Effingham|4.005|.0773|text||
+Fayette|4.328|.0759|image||
+Ford|4.791|.0662|text||
+Franklin|2.570|.0734|text||
+Fulton|3.444|.0785|text||
+Gallatin|2.965|.0763|image||
+Greene|2.359|.0748|image||
+Grundy|2.649|.0749|text||
+Hamilton|3.025|.0775|text||
+Hancock|2.741|.0761|text||
+Hardin|1.000|.0800|image|rate vs implied 0.0803|
+Henderson|1.067|.0753|image||
+Henry|3.068|.0736|image||
+Iroquois|2.827|.0708|image||implied values use corrected principal 210,942 (printed 210,492); printed term/rate confirm it
+Jackson|2.875|.0778|image||
+Jasper|4.413|.0800|text||
+Jefferson|1.899|.0764|text||
+Jersey|3.274|.0757|image||
+Jo Daviess|2.471|.0709|text||
+Johnson|2.741|.0789|text||
+Kane|3.796|.0702|text||
+Kankakee|3.809|.0709|text||
+Kendall|3.432|.0728|text||
+Knox|3.344|.0764|image||
+Lake|2.717|.0641|text||
+LaSalle|3.225|.0732|text||
+Lawrence|3.802|.0799|text||
+Lee|3.108|.0745|text||
+Livingston|4.379|.0764|text||
+Logan|4.402|.0787|text||
+Macon|3.376|.0763|image||
+Macoupin|2.934|.0737|text||
+Madison|3.256|.0701|text||
+Marion|3.976|.0775|image||county printed "Mairon"
+Marshall|1.909|.0726|text||
+Mason|4.649|.0795|text||
+Massac|1.858|.0664|text||
+McDonough|3.165|.0784|text||
+McHenry|2.808|.0723|text||
+McLean|3.551|.0698|text||
+Menard|2.666|.0709|text||
+Mercer|1.707|.0786|text||
+Monroe|1.841|.0776|text||
+Montgomery|3.751|.0776|text||
+Morgan|2.842|.0679|text||
+Moultrie|2.640|.0744|text||
+Ogle|2.264|.0725|text||
+Peoria|3.480|.0729|text||
+Perry|2.838|.0756|text||
+Piatt|3.061|.0764|text||
+Pike|2.211|.0797|text||
+Pope|2.088|.0800|image|term vs implied 2.081|
+Pulaski|1.009|.0800|image||
+Putnam|1.529|.0739|text||
+Randolph|2.684|.0746|text||
+Richland|2.066|.0782|text||
+Rock Island|4.548|.0715|text||
+Saline|1.270|.0769|image||
+Sangamon|3.349|.0737|text||
+Schuyler|2.420|.0795|text||
+Scott|2.419|.0782|image||
+Shelby|5.711|.0757|text||
+Stark|1.495|.0780|text||
+St. Clair|3.071|.0728|text||
+Stephenson|3.710|.0704|text||
+Tazewell|3.044|.0710|text||
+Union|3.612|.0797|image||
+Vermilion|5.191|.0708|text||
+Wabash|3.343|.0798|text||
+Warren|2.848|.0756|text||
+Washington|3.835|.0779|text||
+Wayne|3.412|.0702|text||
+White|1.784|.0775|image||
+Whiteside|3.663|.0756|text||
+Will|4.447|.0720|text||
+Williamson|1.704|.0800|text||
+Winnebago|4.082|.0706|image||
+Woodford|2.959|.0779|text||

@@ -1,0 +1,110 @@
+# Table XIII, Mortgages on Lands, 1870: average term and average rate of interest columns. Fifth Biennial Report, IL BLS (1888), pp. lxxxviii-lxxxix (PDF 95-96).
+# term = average term in years; rate = average rate as a decimal. Values are strings exactly as printed (".08" = .0800; "1." = 1.000).
+# Rows and county labels follow table13_lands_1870.txt.
+# src: text = PDF text layer, kept only where it matched BOTH implied checks; image = read from the 600-dpi scan.
+# Implied checks: term = existing_principal / amount; rate = existing_interest / existing_principal x 2 (the x 2 is empirical: it reproduces nearly every printed lands/lots rate; the Report does not say why).
+# flag = printed value differs from the implied value by more than rounding (tolerance widens for values printed with fewer decimals, e.g. ".08"). Implied values use the principal corrections applied in build_il_panel.py. Printed value is kept; see note.
+county|term|rate|src|flag|note
+The State|3.119|.094|image|term vs implied 3.586|printed term 3.119 (also text p. lviii) vs implied 3.586 from State totals
+Adams|2.369|.0937|image||
+Alexander|1.789|.10|image||
+Bond|2.648|.0988|text||
+Boone|4.269|.0930|text||
+Brown|1.594|.0995|image|rate vs implied 0.0975|
+Bureau|4.418|.0946|image||
+Calhoun|1.705|.0951|text||
+Carroll|3.436|.0914|text||
+Cass|2.602|.0972|image||
+Champaign|2.890|.0975|image|term vs implied 3.89|
+Christian|2.465|.0981|text||
+Clark|1.763|.0908|image||
+Clay|1.970|.0949|image||
+Clinton|2.675|.0973|text||
+Coles|1.816|.0902|text||
+Cook|5.068|.0895|image|term vs implied 3.668|
+Crawford|2.700|.0982|text||
+Cumberland|3.828|.1000|image||
+DeKalb|3.079|.0953|text||
+DeWitt|3.568|.0973|image||
+Douglas|2.943|.0972|text||
+DuPage|2.955|.0864|text||
+Edgar|2.111|.0928|image||
+Edwards|2.370|.0895|text||
+Effingham|2.650|.0866|image||
+Fayette|3.575|.0877|text||
+Ford|3.754|.0975|text||
+Franklin|1.597|.0909|text||
+Fulton|3.264|.0954|text||
+Gallatin|2.669|.1000|image||
+Greene|1.649|.0974|image||
+Grundy|3.064|.0959|text||
+Hamilton|1.456|.0977|text||
+Hancock|2.280|.0946|image||
+Hardin|1.474|.10|image||
+Henderson|2.053|.0983|image||
+Henry|2.888|.0987|image|rate vs implied 0.0997|
+Iroquois|3.794|.0956|text||
+Jackson|2.689|.0988|image|term vs implied 1.434|
+Jasper|1.782|.0952|text||
+Jefferson|1.203|.0983|text||
+Jersey|2.487|.0952|text||
+Jo Daviess|2.115|.0927|image||
+Johnson|1.358|.0990|text||
+Kane|3.572|.0855|image||
+Kankakee|3.290|.0952|text||
+Kendall|4.218|.0958|image||
+Knox|2.192|.0963|text||
+Lake|2.596|.0884|text||
+LaSalle|3.004|.0928|image|term vs implied 3.303|
+Lawrence|2.355|.0916|text||
+Lee|3.955|.0949|text||
+Livingston|4.043|.0979|text||
+Logan|3.054|.0991|image||
+Macon|3.448|.0981|text||
+Macoupin|2.926|.0986|text||
+Madison|2.071|.0982|text||
+Marion|1.718|.0893|text||
+Marshall|2.792|.0957|text||
+Mason|2.277|.0993|image||
+Massac|1.823|.0944|text||
+McDonough|2.158|.0956|text||
+McHenry|3.407|.0932|text||
+McLean|3.390|.0983|text||
+Menard|2.168|.0966|text||
+Mercer|2.311|.0952|image||
+Monroe|2.737|.0982|image||
+Montgomery|2.049|.0953|image|term vs implied 1.972|rate printed without leading point
+Morgan|2.240|.0990|text||
+Moultrie|2.522|.1015|image||
+Ogle|4.380|.0966|image||
+Peoria|3.223|.0945|image||
+Perry|2.691|.0971|text||
+Piatt|4.128|.0984|image||
+Pike|2.093|.0980|image||
+Pope|2.578|.0992|image||
+Pulaski|2.644|.0923|text||
+Putnam|2.816|.0953|text||
+Randolph|3.309|.0957|image||
+Richland|1.819|.0963|text||
+Rock Island|1.771|.0941|text||
+Saline|1.658|.0993|text||
+Sangamon|2.283|.0985|text||
+Schuyler|1.781|.0962|image||
+Scott|1.839|.0991|image||rate printed without leading point
+Shelby|2.145|.0934|text||
+Stark|3.062|.0979|text||
+St. Clair|2.495|.0969|text||
+Stephenson|3.064|.0941|text||
+Tazewell|2.095|.0969|text||
+Union|2.114|.0986|text||
+Vermilion|3.051|.0974|text||
+Wabash|2.147|.0995|text||
+Warren|1.993|.0975|text||
+Washington|3.189|.0988|image||
+Wayne|3.246|.10|image||
+White|2.117|.0914|text||
+Whiteside|3.297|.0915|text||
+Will|2.785|.0910|image||
+Williamson|1.731|.0955|text||
+Winnebago|3.987|.0877|text||
+Woodford|2.342|.0969|image|term vs implied 3.342|

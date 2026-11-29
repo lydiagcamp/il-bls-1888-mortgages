@@ -1,0 +1,110 @@
+# Table VIII, Mortgages on Lots, 1880: average term and average rate of interest columns. Fifth Biennial Report, IL BLS (1888), pp. lxxvi-lxxvii (PDF 83-84).
+# term = average term in years; rate = average rate as a decimal. Values are strings exactly as printed (".08" = .0800; "1." = 1.000).
+# Rows and county labels follow table08_lots_1880.txt.
+# src: text = PDF text layer, kept only where it matched BOTH implied checks; image = read from the 600-dpi scan.
+# Implied checks: term = existing_principal / amount; rate = existing_interest / existing_principal x 2 (the x 2 is empirical: it reproduces nearly every printed lands/lots rate; the Report does not say why).
+# flag = printed value differs from the implied value by more than rounding (tolerance widens for values printed with fewer decimals, e.g. ".08"). Implied values use the principal corrections applied in build_il_panel.py. Printed value is kept; see note.
+county|term|rate|src|flag|note
+The State|2.940|.0764|image|term vs implied 3.466; rate vs implied 0.0717|rate cell partly cut off in scan; .0764 matches text p. lviii (7.644). Printed term 2.940 (also in text) vs implied 3.466 from the State totals
+Adams|2.865|.0745|text||
+Alexander|2.385|.0744|image||
+Bond|1.532|.0785|text||
+Boone|2.764|.0777|text||
+Brown|3.177|.08|image||
+Bureau|3.466|.0797|text||
+Calhoun|1.484|.08|image||
+Carroll|3.018|.08|image||
+Cass|2.909|.0856|text||
+Champaign|3.112|.0742|text||
+Christian|1.680|.0789|text||
+Clark|2.718|.0797|text||
+Clay|1.626|.0791|text||
+Clinton|2.043|.0725|text||
+Coles|2.531|.0787|text||
+Cook|3.723|.0699|text||
+Crawford|2.652|.0797|image||
+Cumberland|2.902|.08|image||
+DeKalb|2.643|.0783|text||
+DeWitt|2.311|.0789|text||
+Douglas|2.234|.0772|text||
+DuPage|2.690|.0753|text||
+Edgar|2.367|.0793|image||
+Edwards|1.145|.0753|text||
+Effingham|1.639|.0728|image||
+Fayette|2.405|.0797|image||
+Ford|1.697|.0781|image||
+Franklin|2.568|.08|image||
+Fulton|2.213|.0786|text||
+Gallatin|2.406|.0779|text||
+Greene|2.289|.0802|text||
+Grundy|3.315|.0787|text||
+Hamilton|2.097|.0778|text||
+Hancock|2.245|.0799|text||
+Hardin|1.|.08|image||
+Henderson|1.717|.0803|text||
+Henry|2.897|.0797|image||
+Iroquois|1.817|.0787|image|rate vs implied 0.1046|rate implies interest 3,035 and principal + 3,035 = printed total 80,174; transcribed interest 4,035 is a misread or misprint
+Jackson|2.212|.0793|image||
+Jasper|1.433|.0784|text||
+Jefferson|1.100|.0815|text||
+Jersey|2.932|.0793|text||
+Jo Daviess|1.804|.0756|image||
+Johnson|2.590|.0811|image|rate vs implied 0.0911|printed interest 423 implies .0911; principal + 423 = printed total 9,711
+Kane|3.413|.0756|image||
+Kankakee|3.599|.0774|text||
+Kendall|3.410|.08|image||
+Knox|2.565|.0792|text||
+Lake|3.358|.0702|text||
+LaSalle|2.446|.0739|image||
+Lawrence|2.041|.0771|text||
+Lee|3.351|.0731|text||
+Livingston|2.976|.0783|text||
+Logan|2.011|.0780|text||
+Macon|2.884|.0783|image||
+Macoupin|2.323|.0787|text||
+Madison|2.183|.0781|image||
+Marion|3.405|.0772|image||county printed "Mairon"
+Marshall|1.948|.0779|text||
+Mason|2.191|.0781|text||
+Massac|1.176|.0687|text||
+McDonough|2.245|.0814|text||
+McHenry|2.853|.0738|image||
+McLean|2.896|.0774|text||
+Menard|2.505|.08|image||
+Mercer|1.704|.0797|text||
+Monroe|2.206|.0751|text||
+Montgomery|1.692|.0886|image|rate vs implied 0.0786|
+Morgan|2.882|.0767|text||
+Moultrie|2.686|.0794|text||
+Ogle|2.695|.0792|text||
+Peoria|4.565|.0750|text||
+Perry|3.108|.0778|image||
+Piatt|2.397|.0785|text||
+Pike|2.731|.0806|image||
+Pope|1.|.08|image||
+Pulaski|2.808|.0783|image||
+Putnam|2.614|.0806|image||
+Randolph|2.857|.0775|text||
+Richland|1.690|.0784|image||
+Rock Island|2.837|.0776|image||
+Saline|2.381|.0855|text||
+Sangamon|4.120|.0765|text||
+Schuyler|1.327|.0789|text||
+Scott|1.585|.08|image||
+Shelby|3.132|.0806|image||
+Stark|2.198|.08|image||
+St. Clair|2.550|.0743|text||
+Stephenson|2.985|.0778|text||
+Tazewell|2.692|.0770|image||
+Union|2.691|.0769|image||
+Vermilion|2.968|.0765|text||
+Wabash|1.444|.08|image||
+Warren|4.567|.0799|image|term vs implied 4.657|
+Washington|2.124|.0788|text||
+Wayne|3.412|.08|image||
+White|1.643|.0786|image||
+Whiteside|2.805|.0788|text||
+Will|2.464|.0693|image||
+Williamson|1.|.08|image||
+Winnebago|3.181|.0738|text||
+Woodford|1.752|.0793|text||

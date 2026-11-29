@@ -1,0 +1,110 @@
+# Table XV, Mortgages on Personal Property (chattels), 1870: average term and average rate of interest columns. Fifth Biennial Report, IL BLS (1888), pp. xcii-xciii (PDF 99-100).
+# term = average term in months; rate = average rate as a decimal. Values are strings exactly as printed (".08" = .0800; "1." = 1.000).
+# Rows and county labels follow table15_chattels_1870.txt (printed labels; the seven-S-county label shift is fixed in the panel build).
+# src: text = PDF text layer, kept only where it matched BOTH implied checks; image = read from the 600-dpi scan.
+# Implied checks: term = existing_principal / amount x 12; rate = existing_interest / existing_principal.
+# flag = printed value differs from the implied value by more than rounding (tolerance widens for values printed with fewer decimals, e.g. ".08"). Implied values use the principal corrections applied in build_il_panel.py. Printed value is kept; see note.
+county|term|rate|src|flag|note
+The State|13.72|.0985|image|term vs implied 13.78|
+Adams|10.80|.0988|image||
+Alexander|8.56|.0977|image||
+Bond|11.43|.0984|text||
+Boone|15.62|.0965|image|rate vs implied 0.0946|
+Brown|12.33|.0998|text||
+Bureau|12.50|.10|image||
+Calhoun|9.50|.0913|text||
+Carroll|14.31|.0980|image||
+Cass|11.05|.0953|image||
+Champaign|12.18|.0982|text||
+Christian|12.94|.0996|image||
+Clark|12.14|.0763|image||last rate digit reads 3 or 8 (this typeface); 3 matches implied .0763
+Clay|8.91|.0942|text||
+Clinton|13.97|.0984|text||
+Coles|9.78|.0958|image||
+Cook|14.33|.10|image||
+Crawford|11.92|.0952|text||
+Cumberland|10.48|.10|image||
+DeKalb|12.76|.0976|image||
+DeWitt|13.57|.0976|image|rate vs implied 0.0996|
+Douglas|10.88|.0997|text||
+DuPage|16.32|.0885|text||
+Edgar|10.69|.0958|text||
+Edwards|12.23|.0967|text||
+Effingham|13.47|.0915|image||
+Fayette|13.52|.0953|text||
+Ford|10.59|.0991|image||
+Franklin|11.38|.10|image|term vs implied 11.36|
+Fulton|13.03|.0975|text||
+Gallatin|12.41|.10|image||
+Greene|10.12|.10|image||
+Grundy|17.01|.0994|text||
+Hamilton|10.68|.10|image|term vs implied 10.69|
+Hancock|12.31|.0981|text||
+Hardin|10.45|.10|image||
+Henderson|12.26|.0988|text||
+Henry|13.54|.0994|image||implied values use corrected principal 174,571 (printed 174,591); printed term/rate confirm it
+Iroquois|13.04|.0987|text||
+Jackson|13.37|.1009|image||
+Jasper|9.80|.0995|image||
+Jefferson|15.86|.10|image||
+Jersey|10.45|.10|image||
+Jo Daviess|12.80|.0906|image||
+Johnson|11.73|.10|image||
+Kane|14.28|.0885|text||
+Kankakee|14.19|.0951|text||
+Kendall|12.50|.0996|image||
+Knox|12.43|.0987|text||
+Lake|12.99|.0947|text||
+LaSalle|12.71|.0985|text||
+Lawrence|12.12|.0947|image||
+Lee|14.50|.0982|image||
+Livingston|11.22|.0977|image||
+Logan|12.07|.0998|image||
+Macon|12.59|.0990|text||
+Macoupin|13.|.0993|image||
+Madison|14.74|.0982|image||
+Marion|9.36|.0914|text||
+Marshall|17.29|.0980|text||
+Mason|14.03|.0992|image||last term digit reads 3 or 8 (this typeface); 3 matches implied 14.03
+Massac|12.07|.0648|text||
+McDonough|11.76|.0987|text||
+McHenry|15.66|.0960|image||
+McLean|12.79|.0971|text||
+Menard|12.10|.0994|image||
+Mercer|12.71|.0989|image||confirms principal correction 66,846 -> 66,346
+Monroe|17.15|.0999|text||
+Montgomery|15.10|.0999|image||
+Morgan|12.30|.0995|image||
+Moultrie|9.90|.10|image||
+Ogle|13.44|.0959|text||
+Peoria|16.63|.0939|image||
+Perry|12.91|.0970|image||
+Piatt|13.86|.0993|text||
+Pike|12.73|.0992|text||
+Pope|5.91|.10|image|term vs implied 5.866|
+Pulaski|9.45|.0924|text||
+Putnam|16.12|.0929|text||
+Randolph|14.71|.0996|image||
+Richland|13.57|.0929|text||
+Rock Island|11.67|.0987|text||
+St. Clair|9.97|.10|image||
+Saline|11.85|.0995|text||
+Sangamon|12.15|.0903|text||
+Schuyler|10.37|.10|image||
+Scott|11.26|.0989|text||
+Shelby|14.88|.0971|image||
+Stark|12.82|.0966|text||
+Stephenson|15.17|.0996|text||
+Tazewell|12.84|.0990|text||
+Union|16.79|.0998|text||
+Vermilion|11.54|.0973|text||
+Wabash|10.62|.10|image||
+Warren|14.89|.0992|image||
+Washington|16.60|.0997|text||
+Wayne|16.31|.10|image||
+White|13.10|.0976|text||
+Whiteside|14.68|.0961|text||
+Will|15.81|.0946|text||
+Williamson|9.90|.10|image||
+Winnebago|12.94|.0984|text||
+Woodford|16.76|.0989|text||

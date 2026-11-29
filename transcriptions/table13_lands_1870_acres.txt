@@ -1,0 +1,112 @@
+# Table XIII, Mortgages on Lands, 1870: Acres columns. Fifth Biennial Report, IL BLS (1888), pp. lxxxviii-lxxxix (PDF 95-96). Values exactly as printed.
+# acres = acres under the mortgages recorded during the year; whole_acres = "Whole number of acres" under the derived existing indebtedness (= acres x average term).
+# Footnote a (Cook, LaSalle): figures are for 1875 (records of 1870 destroyed by fire). Footnote b (Cumberland, Hardin, Wayne) and c (Gallatin): estimated from the totals of 1887.
+# CHECK: whole_acres ties exactly to the State row (6,609,673). acres sums to 2,162,016 vs printed State 2,162,018 (-2); no single cell identified, so printed values kept.
+# Champaign, Woodford, Jackson: whole_acres / acres matches principal/amount, not the printed term (known term misprints); acres are fine.
+# Cook and LaSalle (1875): whole_acres / acres (4.221, 3.707) matches neither printed term nor principal/amount; acres kept as printed.
+# Small whole_acres/term gaps (Cass, Clinton, Fayette, Marshall, Menard, Sangamon) are left; the acres column ties to the State.
+# Washington acres 22,210 is the same as 1887 (not footnoted; No. and amount differ).
+county|acres|whole_acres
+The State|2162018|6609673
+Adams|27214|64470
+Alexander|1480|2648
+Bond|16720|44275
+Boone|14575|62221
+Brown|8102|12915
+Bureau|42707|188680
+Calhoun|3917|6678
+Carroll|13163|45228
+Cass|8360|21853
+Champaign|88571|344541
+Christian|14980|36926
+Clark|8827|15562
+Clay|12701|25021
+Clinton|17047|45801
+Coles|20228|36734
+Cook|40835|172346
+Crawford|5324|14375
+Cumberland|10103|38674
+DeKalb|31410|96711
+DeWitt|24080|85917
+Douglas|17500|51503
+DuPage|11116|32848
+Edgar|16912|35702
+Edwards|7651|18133
+Effingham|9906|26251
+Fayette|7936|28144
+Ford|61947|232549
+Franklin|5688|9084
+Fulton|18100|59078
+Gallatin|15667|41815
+Greene|7992|13179
+Grundy|24631|75469
+Hamilton|6281|9145
+Hancock|19165|43696
+Hardin|3282|4838
+Henderson|15093|30986
+Henry|29331|84708
+Iroquois|68291|259096
+Jackson|16928|45350
+Jasper|2825|5034
+Jefferson|5258|6325
+Jersey|18160|45164
+Jo Daviess|31870|67405
+Johnson|5117|6949
+Kane|18600|66439
+Kankakee|49690|163480
+Kendall|15841|66817
+Knox|35692|78237
+Lake|21917|56897
+LaSalle|65741|243672
+Lawrence|5255|12375
+Lee|31392|124155
+Livingston|68769|278033
+Logan|34192|104422
+Macon|34021|117304
+Macoupin|18895|55287
+Madison|29069|60202
+Marion|11005|18907
+Marshall|14276|39759
+Mason|30416|69257
+Massac|2727|4971
+McDonough|16739|36123
+McHenry|37131|126505
+McLean|95719|324487
+Menard|8857|19192
+Mercer|17004|39296
+Monroe|17348|47481
+Montgomery|17325|35499
+Morgan|19114|42815
+Moultrie|11674|29442
+Ogle|36324|159099
+Peoria|26389|85052
+Perry|8490|22847
+Piatt|36004|148625
+Pike|12627|26428
+Pope|3394|8750
+Pulaski|3666|9693
+Putnam|3750|10560
+Randolph|16790|55558
+Richland|9933|18068
+Rock Island|13121|23237
+Saline|3928|6513
+Sangamon|15248|36711
+Schuyler|9890|17614
+Scott|7201|13243
+Shelby|25590|54891
+Stark|12932|39598
+St. Clair|19631|48979
+Stephenson|34433|105503
+Tazewell|33259|69678
+Union|6337|13396
+Vermilion|37551|114568
+Wabash|5812|12478
+Warren|18074|36021
+Washington|22210|70828
+Wayne|28118|91271
+White|11503|24352
+Whiteside|35200|116054
+Will|51188|142559
+Williamson|2554|4421
+Winnebago|24800|98878
+Woodford|20669|69119

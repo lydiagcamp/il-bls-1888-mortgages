@@ -1,0 +1,110 @@
+# Table XIV, Mortgages on Lots, 1870: average term and average rate of interest columns. Fifth Biennial Report, IL BLS (1888), pp. xc-xci (PDF 97-98).
+# term = average term in years; rate = average rate as a decimal. Values are strings exactly as printed (".08" = .0800; "1." = 1.000).
+# Rows and county labels follow table14_lots_1870.txt.
+# src: text = PDF text layer, kept only where it matched BOTH implied checks; image = read from the 600-dpi scan.
+# Implied checks: term = existing_principal / amount; rate = existing_interest / existing_principal x 2 (the x 2 is empirical: it reproduces nearly every printed lands/lots rate; the Report does not say why).
+# flag = printed value differs from the implied value by more than rounding (tolerance widens for values printed with fewer decimals, e.g. ".08"). Implied values use the principal corrections applied in build_il_panel.py. Printed value is kept; see note.
+county|term|rate|src|flag|note
+The State|2.413|.0985|image|term vs implied 4.073|printed term 2.413 (also text p. lviii) vs implied 4.073 from State totals
+Adams|2.126|.0958|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree)
+Alexander|3.834|.0921|image||
+Bond|1.623|.0997|image||
+Boone|2.268|.0987|text||
+Brown|2.011|.0982|image||
+Bureau|2.148|.0977|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree)
+Calhoun|1.523|.06|image||
+Carroll|2.209|.0991|text||
+Cass|1.468|.10|image||
+Champaign|2.417|.0975|text||
+Christian|1.641|.0992|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree)
+Clark|1.740|.0998|image|rate vs implied 0.1003|
+Clay|1.493|.0982|image||
+Clinton|2.389|.0856|image||
+Coles|1.803|.0990|image||
+Cook|4.663|.0989|image||
+Crawford|2.746|.0985|image||
+Cumberland|2.902|.10|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree)
+DeKalb|1.919|.0975|image||
+DeWitt|2.466|.0970|image||
+Douglas|1.482|.0981|text||
+DuPage|2.653|.0884|text||
+Edgar|1.544|.0973|image||
+Edwards|1.989|.0913|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree)
+Effingham|1.900|.0898|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree)
+Fayette|1.679|.0944|image||
+Ford|2.120|.0981|text||
+Franklin|1.133|.10|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree); 3s print like 8s here
+Fulton|2.961|.0972|text||
+Gallatin|2.965|.10|image||
+Greene|1.478|.0985|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree)
+Grundy|1.706|.0990|image||
+Hamilton|1.438|.10|image||last term digit clipped (7, 8 or 9; reads 8); fits amount 1,598 (illegible "1,59_")
+Hancock|1.711|.0959|text||
+Hardin|1.|.10|image||
+Henderson|1.441|.10|image||
+Henry|2.529|.0993|image||
+Iroquois|2.625|.0868|image||
+Jackson|1.781|.0985|text||
+Jasper|3.553|.10|image||
+Jefferson|1.078|.0987|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree)
+Jersey|3.285|.08|image|term vs implied 1.995|term excludes the $30,000 mortgage in recorded amount (footnote d): 152,460 / 3.285 = 46,411 = 76,411 - 30,000
+Jo Daviess|1.873|.0982|image||
+Johnson|1.|.10|image||
+Kane|2.238|.0933|image||last term digit clipped by column rule in scan; taken from implied value (visible digits agree)
+Kankakee|2.796|.0987|text||
+Kendall|2.544|.0991|text||
+Knox|2.245|.0970|image||
+Lake|1.813|.0925|image||
+LaSalle|3.564|.0989|image||
+Lawrence|1.560|.0999|text||
+Lee|4.053|.0936|image||
+Livingston|2.166|.0984|text||
+Logan|2.309|.0784|image||
+Macon|2.234|.0997|text||
+Macoupin|1.364|.0989|text||
+Madison|1.943|.0992|text||
+Marion|1.475|.0949|image||county printed "Mairon"
+Marshall|1.417|.0940|text||
+Mason|1.362|.0994|image||
+Massac|1.242|.0962|image|term vs implied 0.4567|term excludes the $30,400 mortgage in recorded amount (footnote e): 21,955 / 1.242 = 17,677 = 48,077 - 30,400
+McDonough|1.748|.0981|text||
+McHenry|1.751|.0981|image||confirms principal correction 116,805 -> 116,305
+McLean|3.663|.0979|text||
+Menard|1.765|.0905|text||
+Mercer|1.311|.0982|image||confirms principal correction 43,686 -> 42,686
+Monroe|1.840|.0999|text||
+Montgomery|1.211|.0988|image||
+Morgan|2.090|.0997|text||
+Moultrie|1.088|.10|image||
+Ogle|2.394|.0946|text||
+Peoria|2.270|.0977|text||
+Perry|2.290|.0989|text||
+Piatt|1.691|.0957|image||
+Pike|1.756|.0997|text||
+Pope|3.118|.0924|text||
+Pulaski|1.246|.0845|text||
+Putnam|1.336|.0981|image||
+Randolph|1.597|.0964|text||
+Richland|1.418|.0975|text||
+Rock Island|2.301|.0986|text||
+Saline|2.381|.10|image|term vs implied 2.279|term and rate both imply principal 2,340, but printed 2,240 + 117 = printed total 2,357
+Sangamon|2.635|.0950|text||
+Schuyler|1.064|.0974|image||
+Scott|1.330|.0999|image||
+Shelby|1.874|.10|image||confirms principal correction 29,306 -> 79,306
+Stark|1.375|.10|image||confirms principal correction 79,677 -> 29,677
+St. Clair|2.609|.0976|image||rate printed without leading point
+Stephenson|2.568|.0982|text||
+Tazewell|1.505|.0986|text||
+Union|1.452|.0990|text||
+Vermilion|1.846|.10|image||
+Wabash|1.460|.10|image||
+Warren|1.695|.0993|text||
+Washington|1.964|.0978|image||
+Wayne|3.412|.10|image||
+White|1.102|.0958|image||
+Whiteside|1.992|.0958|text||
+Will|2.009|.0851|image|term vs implied 0.5838|term excludes the $600,000 mortgage in recorded amount (footnote f): 493,758 / 2.009 = 245,773 = 845,773 - 600,000
+Williamson|1|.0858|image|rate vs implied 0.0870|term printed "1" (no point)
+Winnebago|2.949|.0915|text||
+Woodford|2.203|.0927|text||

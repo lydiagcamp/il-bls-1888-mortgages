@@ -1,0 +1,119 @@
+# Table XV, Mortgages on Personal Property, 1870. Fifth Biennial Report, IL BLS (1888), pp. xcii-xciii (PDF 99-100). Values and county labels exactly as printed. Average term/rate columns not transcribed.
+# Footnote a (Cook, LaSalle; printed "Cook (1875)", "LaSalle (1875)"): "Records of 1870 destroyed by fire." Figures are for 1875.
+# Footnote b (Cumberland, Hardin, Wayne): "Estimated from the totals of 1887; the records of 1870 destroyed by fire."
+# Footnote c (Gallatin): "Estimated from totals of 1880; the records of 1870 so imperfectly kept, no transcript could be made."  (NB: 1880, unlike XIII/XIV which say 1887.)
+# Footnote d (Massac): "One mortgage for $30,400 on mill machinery, etc., included in computations."
+# SCAN: last digit of existing_total cut off at page edge for Massac, McDonough, McHenry, McLean, Menard, Mercer, Monroe (left blank; printed stubs 37,77_ / 63,35_ / 114,18_ / 251,43_ / 31,08_ / 72,90_ / 163,26_).
+# LABEL MISPRINT -- same as Table IX. Printed labels of seven S counties are shifted; values match Table XXI under:
+#   printed St. Clair -> Saline; Saline -> Sangamon; Sangamon -> Schuyler; Schuyler -> Scott; Scott -> Shelby; Shelby -> Stark; Stark -> St. Clair.
+# MISPRINTS (printed value kept here; implied value confirmed by Table XXI AND row/column checks):
+#   Henry principal 174,591 -> 174,571 (row: 174,571 + 17,352 = printed total 191,923).
+#   Mercer principal 66,846 -> 66,346 (row: 66,346 + 6,562 = 72,908, printed stub 72,90_).
+#   Massac existing_n 15 -> 14; Rock Island existing_n 116 -> 126; printed "Saline" (= Sangamon) existing_n 254 -> 154. With these, existing_n ties to State 30,485.
+#   Wayne n 150 -> 155. Wayne is estimated from 1887 totals (footnote b); Table III (1887) n = 155 (amount 38,451 identical), and Table XVIII (p. ci, PDF 108) prints Wayne's 1870 total as 155 / 38,451. With 155, recorded n ties to State 27,196.
+# CHECKS: amount and interest tie exactly. Recorded n ties after the Wayne fix. Principal ties exactly after Henry and Mercer.
+# vs Table XXI 1870 columns (= existing n, principal): XXI misprints Marion 24,480 (XV 24,430, row ties), which is XXI's +$50.
+county|n|amount|existing_n|existing_principal|existing_interest|existing_total
+The State|27196|11989137|30485|13762541|1358505|15121046
+Adams|328|154759|295|139288|13762|153050
+Alexander|25|12408|17|8851|864|9715
+Bond|70|24239|66|23087|2272|25359
+Boone|110|39724|142|51702|4889|56591
+Brown|68|19588|69|20123|2008|22131
+Bureau|205|63162|212|65798|6580|72378
+Calhoun|44|11919|35|9434|861|10295
+Carroll|276|97938|33|116798|11446|128244
+Cass|95|57794|87|53217|5072|58289
+Champaign|342|141884|348|144016|14142|158158
+Christian|291|131926|313|142262|14169|156431
+Clark|41|13073|41|13220|1009|14229
+Clay|46|14818|34|11004|1037|12041
+Clinton|157|74907|182|87201|8581|95782
+Coles|156|46426|127|37839|3625|41464
+Cook|9843|5346771|11755|6384932|638493|7023425
+Crawford|41|10810|41|10740|1022|11762
+Cumberland|130|28274|113|24691|2470|27161
+DeKalb|383|125318|407|133253|13005|146258
+DeWitt|148|52391|167|59246|5901|65147
+Douglas|146|53585|132|48579|4843|53422
+DuPage|38|14142|51|19241|1703|20944
+Edgar|139|38896|123|34646|3319|37965
+Edwards|12|3873|12|3950|382|4332
+Effingham|75|26134|84|29338|2684|32022
+Fayette|99|32940|111|37112|3537|40649
+Ford|176|78452|155|69237|6861|76098
+Franklin|5|373|4|353|35|388
+Fulton|159|61276|172|66531|6487|73018
+Gallatin|217|42026|223|43460|4346|47806
+Greene|63|17620|53|14856|1486|16342
+Grundy|194|70684|274|100189|9959|110148
+Hamilton|21|3764|18|3354|335|3689
+Hancock|222|69809|228|71607|7025|78632
+Hardin|75|10086|65|8788|879|9667
+Henderson|131|41486|134|42383|4187|46570
+Henry|407|154712|459|174591|17352|191923
+Iroquois|340|134317|369|145957|14406|160363
+Jackson|101|36992|112|41220|4158|45378
+Jasper|27|2972|22|2430|242|2672
+Jefferson|34|12285|44|16241|1624|17865
+Jersey|123|35950|107|31308|3131|34439
+Jo Daviess|114|44996|122|48000|4349|52349
+Johnson|13|1752|12|1713|171|1884
+Kane|187|84910|221|101045|8942|109987
+Kankakee|259|98673|305|116684|11097|127781
+Kendall|115|40996|119|42700|4253|46953
+Knox|421|164282|435|170167|16795|186962
+Lake|110|38006|118|41139|3896|45035
+LaSalle|596|261053|648|276493|27235|303728
+Lawrence|30|10982|30|11090|1050|12140
+Lee|413|160270|499|193662|19018|212680
+Livingston|395|111385|370|104144|10175|114319
+Logan|281|168262|282|169246|16891|186137
+Macon|283|104653|296|109797|10871|120668
+Macoupin|289|92998|312|100750|10004|110754
+Madison|296|137116|363|168419|16539|184958
+Marion|93|31320|72|24430|2233|26663
+Marshall|195|76146|280|109722|10753|120475
+Mason|289|138850|337|162341|16104|178445
+Massac|15|35273|15|35474|2299|
+McDonough|190|58840|186|57659|5691|
+McHenry|253|79830|329|104186|10002|
+McLean|502|215032|535|229184|22254|
+Menard|71|28039|71|28278|2811|
+Mercer|189|62638|200|66846|6562|
+Monroe|262|103865|374|148433|14828|
+Montgomery|175|57310|219|72118|7205|79323
+Morgan|149|73809|153|75657|7528|83185
+Moultrie|53|17589|44|14513|1451|15964
+Ogle|306|115537|343|129400|12409|141809
+Peoria|413|183727|572|254622|23908|278530
+Perry|61|15518|65|16693|1619|18312
+Piatt|106|51280|122|59224|5881|65105
+Pike|242|73200|256|77653|7703|85356
+Pope|6|628|3|307|31|338
+Pulaski|47|14552|37|11463|1059|12522
+Putnam|53|16872|71|22665|2106|24771
+Randolph|141|39022|172|47837|4765|52602
+Richland|33|7030|38|7952|739|8691
+Rock Island|119|40622|116|39503|3899|43402
+St. Clair|72|10166|60|8445|845|9290
+Saline|257|129701|254|128075|12743|140818
+Sangamon|106|31832|107|32234|2911|35145
+Schuyler|97|28343|83|24494|2449|26943
+Scott|200|67578|187|63416|6272|69688
+Shelby|152|50921|187|63136|6140|69276
+Stark|265|118091|282|126162|12187|138349
+Stephenson|231|120869|291|152792|15218|168010
+Tazewell|278|116230|297|124368|12312|136680
+Union|46|9725|64|13600|1357|14957
+Vermilion|160|69736|154|67059|6525|73584
+Wabash|36|10697|32|9462|946|10408
+Warren|205|82299|255|102116|10130|112246
+Washington|167|83764|231|115868|11552|127420
+Wayne|150|38451|210|52257|5226|57483
+White|134|31324|145|34191|3337|37528
+Whiteside|371|136022|444|166398|15990|182388
+Will|398|163250|522|215079|20346|235425
+Williamson|32|4034|26|3326|333|3659
+Winnebago|255|120002|274|129400|12733|142133
+Woodford|211|98736|293|137901|13638|151539

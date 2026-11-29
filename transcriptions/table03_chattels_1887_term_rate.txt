@@ -1,0 +1,110 @@
+# Table III, Mortgages on Personal Property (chattels), 1887: average term and average rate of interest columns. Fifth Biennial Report, IL BLS (1888), pp. lxiv-lxv (PDF 71-72).
+# term = average term in months; rate = average rate as a decimal. Values are strings exactly as printed (".08" = .0800; "1." = 1.000).
+# Rows and county labels follow table03_chattels_1887.txt.
+# src: text = PDF text layer, kept only where it matched BOTH implied checks; image = read from the 600-dpi scan.
+# Implied checks: term = existing_principal / amount x 12; rate = existing_interest / existing_principal.
+# flag = printed value differs from the implied value by more than rounding (tolerance widens for values printed with fewer decimals, e.g. ".08"). Implied values use the principal corrections applied in build_il_panel.py. Printed value is kept; see note.
+county|term|rate|src|flag|note
+The State|14.3225|.078258|image||term printed 14.3225; text p. lviii says 14.32; implied 14.3324
+Adams|10.85|.0741|text||
+Alexander|7.47|.0800|text||
+Bond|9.87|.0788|text||
+Boone|15.58|.0737|text||
+Brown|13.50|.0800|image||
+Bureau|14.94|.0799|text||
+Calhoun|12.63|.0780|image||
+Carroll|12.68|.0771|image||
+Cass|10.83|.0772|image||
+Champaign|11.40|.0781|text||
+Christian|12.74|.0793|image||
+Clark|10.16|.0800|text||
+Clay|11.54|.0786|image||
+Clinton|16.15|.0729|image||
+Coles|9.85|.0781|image||
+Cook|15.91|.078940|text||
+Crawford|15.03|.0800|text||
+Cumberland|10.48|.0794|text||
+DeKalb|13.07|.0736|image||
+DeWitt|12.83|.0786|text||
+Douglas|12.59|.0793|text||
+DuPage|16.14|.0685|image||
+Edgar|10.91|.0795|text||
+Edwards|13.45|.0766|text||
+Effingham|13.11|.0693|text||
+Fayette|12.57|.0795|image||
+Ford|10.88|.0782|text||
+Franklin|9.13|.0800|text||
+Fulton|15.05|.0776|image||
+Gallatin|11.40|.0794|text||
+Greene|12.89|.0789|image||
+Grundy|15.90|.0791|image||
+Hamilton|11.86|.0799|text||
+Hancock|11.51|.0783|text||
+Hardin|10.45|.0807|text||
+Henderson|12.42|.0814|image|rate vs implied 0.0293|printed interest 1,127 implies .0293; rate .0814 implies interest ~3,127, but printed total 39,542 = principal + 1,127
+Henry|15.24|.0795|image||
+Iroquois|11.85|.0792|image||
+Jackson|14.65|.0794|text||
+Jasper|10.48|.0783|image|term vs implied 10.53|
+Jefferson|10.18|.0794|text||
+Jersey|15.02|.0799|image|rate vs implied 0.0826|
+Jo Daviess|13.00|.0755|image||
+Johnson|10.72|.0799|image||
+Kane|13.59|.0716|image||
+Kankakee|16.36|.0768|text||
+Kendall|14.96|.0738|image||
+Knox|11.44|.0788|image||
+Lake|12.87|.0661|text||
+LaSalle|12.67|.0775|text||
+Lawrence|12.25|.0790|text||
+Lee|14.11|.0769|image||
+Livingston|13.44|.0793|text||
+Logan|14.31|.0800|text||
+Macon|13.92|.0790|image||
+Macoupin|13.09|.0791|image||
+Madison|13.85|.0759|text||
+Marion|15.37|.0800|image||
+Marshall|14.23|.0749|text||
+Mason|15.74|.0787|image||
+Massac|12.01|.0760|image||
+McDonough|12.05|.0790|image||
+McHenry|15.30|.0769|text||
+McLean|12.89|.0791|text||
+Menard|10.30|.0799|text||
+Mercer|10.99|.0800|image||
+Monroe|16.25|.0789|text||
+Montgomery|12.37|.0785|text||
+Morgan|10.55|.0794|text||
+Moultrie|14.28|.08|image||
+Ogle|13.77|.0780|image||
+Peoria|15.30|.0782|text||
+Perry|12.19|.0794|text||
+Piatt|10.21|.0799|image||
+Pike|12.40|.0799|text||
+Pope|14.98|.08|image||
+Pulaski|11.60|.0799|text||
+Putnam|15.14|.0756|text||
+Randolph|12.03|.0789|text||
+Richland|16.84|.0736|text||
+Rock Island|12.04|.0785|text||
+Saline|9.82|.0781|text||
+Sangamon|11.91|.0794|text||
+Schuyler|13.68|.0788|text||
+Scott|10.37|.0799|text||
+Shelby|13.34|.0787|text||
+Stark|14.60|.0796|text||
+St. Clair|14.02|.0751|image||
+Stephenson|13.15|.0783|text||
+Tazewell|12.65|.0784|text||
+Union|14.86|.0792|text||
+Vermilion|11.60|.0782|text||
+Wabash|13.67|.08|image||
+Warren|11.81|.0798|text||
+Washington|15.59|.0784|text||
+Wayne|16.31|.0799|image||
+White|10.54|.0793|image|rate vs implied 0.0783|
+Whiteside|13.11|.0798|text||
+Will|16.24|.0753|image||
+Williamson|11.33|.0801|text||
+Winnebago|12.50|.0781|image||
+Woodford|16.17|.0706|image||

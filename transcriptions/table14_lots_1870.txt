@@ -1,0 +1,120 @@
+# Table XIV, Mortgages on Lots, 1870. Fifth Biennial Report, IL BLS (1888), pp. xc-xci (PDF 97-98). Values exactly as printed. Lots and average term/rate columns not transcribed. Printed "Mairon" = Marion.
+# Footnote a (Cook, LaSalle; printed "Cook (1875)", "LaSalle(1875)"): "Records of 1870 destroyed by fire." Figures are for 1875.
+# Footnote b (Cumberland, Hardin, Wayne): "Estimated from the totals of 1887--the records of 1870 destroyed by fire."
+# Footnote c (Gallatin): "Estimated from the totals of 1887--the records of 1870 so imperfectly kept no transcript could be made."
+# Footnote d (Jersey): "One mortgage for $30,000 included in recorded amount only, property consisting partly of factory machinery, etc., located in St. Louis, Mo."
+# Footnote e (Massac): "One mortgage for $30,400 on saw-mill plant included in recorded amount only."
+# Footnote f (Will): "One mortgage for $600,000 given by the Kankakee Improvement Co. included in the recorded amount only."
+# ILLEGIBLE: Hamilton amount printed "1,59_" (last digit broken); transcribed 1598, the only value that fits the printed term (2,298 / 1.438 = 1,598.1; terms rounding to 1.438 give 1,597.5-1,598.6). Union amount last digit 3 or 8; read as 8 on the scan by the user (transcribed 16878).
+# MISPRINTS (printed value kept here; implied value confirmed by Table XX AND row/column checks):
+#   Brown existing_n 33 -> 44 (XX = 44; column sum then ties).
+#   McHenry principal 116,805 -> 116,305; Mercer principal 43,686 -> 42,686; Shelby principal 29,306 -> 79,306; Stark principal 79,677 -> 29,677 (XX agrees; row principal+interest=total ties; column then ties exactly to State $170,980,907).
+#   Clark interest 1,991 -> 1,981 (row check; not used).
+# CHECKS: n ties to State. amount sums to $49,988 under State ($41,981,650) -- unresolved; no other table reports 1870 recorded lots amount.
+#   State row is internally off by $900 (principal + interest = 179,404,941 vs printed total 179,405,841); interest column (after Clark) sums to State + 900, so State interest likely misprinted 8,424,034 for 8,424,934. Not used.
+# vs Table XX 1870 columns: Table XX misprints Hamilton 2,208 (XIV 2,298, row ties) and State $170,989,907 (XIV State $170,980,907 matches county sum). This resolves XX's -$9,090 gap.
+# CHECK (2026-11-27): county amount column sums to 41,931,670 vs printed State 41,981,650 (-49,980). Every county amount fits its printed term (principal / amount), except the three footnoted single mortgages (Jersey, Massac, Will), which are explained. The State total likely misprints 8 for 3 (41,931,650), leaving a +$20 residual.
+county|n|amount|existing_n|existing_principal|existing_interest|existing_total
+The State|21365|41981650|75536|170980907|8424034|179405841
+Adams|373|607100|793|1290694|61824|1352518
+Alexander|57|66652|218|255543|11767|267310
+Bond|45|40531|73|65782|3279|69061
+Boone|60|34240|136|77656|3832|81488
+Brown|22|14643|33|29447|1446|30893
+Bureau|132|78256|283|168094|8211|176305
+Calhoun|1|1250|1|1904|57|1961
+Carroll|35|36847|77|81395|4033|85428
+Cass|37|25463|54|37380|1869|39249
+Champaign|239|190559|578|460581|22453|483034
+Christian|39|29363|64|48185|2390|50575
+Clark|32|22822|56|39710|1991|41691
+Clay|45|25042|67|37388|1836|39224
+Clinton|60|64985|143|155249|6645|161894
+Coles|63|52009|113|93772|4642|98414
+Cook|11157|31899648|52025|148748059|7355591|156103650
+Crawford|15|7264|41|19947|982|20929
+Cumberland|50|24898|145|72254|3613|75867
+DeKalb|126|87786|242|168461|8212|176673
+DeWitt|45|33474|111|82547|4003|86550
+Douglas|62|31522|92|46716|2291|49007
+DuPage|136|197818|361|524811|23197|548008
+Edgar|65|35392|100|54645|2658|57303
+Edwards|29|11128|58|22133|1010|23143
+Effingham|52|38670|99|73473|3299|76772
+Fayette|28|14744|47|24755|1168|25923
+Ford|50|41385|106|87736|4303|92039
+Franklin|10|3858|11|4371|218|4589
+Fulton|96|72777|284|215493|10473|225966
+Gallatin|36|13702|107|40626|2031|42657
+Greene|44|33319|65|49245|2425|51670
+Grundy|102|64059|174|109285|5410|114695
+Hamilton|7|1598|10|2298|115|2413
+Hancock|110|75183|188|128638|6168|134806
+Hardin|10|2042|10|2042|102|2144
+Henderson|31|17130|45|24684|1234|25918
+Henry|198|155567|501|393429|19534|412963
+Iroquois|102|37917|268|99532|4320|103852
+Jackson|78|66296|139|118073|5815|123888
+Jasper|2|235|7|835|42|877
+Jefferson|38|16073|41|17327|855|18182
+Jersey|47|76411|154|152460|6098|158558
+Jo Daviess|160|93282|300|174717|8579|183296
+Johnson|5|1041|5|1041|52|1093
+Kane|561|514374|1255|1151169|53702|1204871
+Kankakee|145|124334|405|347638|17156|364794
+Kendall|32|23192|81|59000|2923|61923
+Knox|253|218063|568|489551|23743|513294
+Lake|173|205791|314|373099|17256|390355
+LaSalle|543|640673|1935|2283358|112912|2396270
+Lawrence|19|11453|30|17867|892|18759
+Lee|119|98085|482|397538|18605|416143
+Livingston|117|85299|253|184758|9090|193848
+Logan|90|79183|208|182833|7167|190000
+Macon|126|103666|281|231590|11545|243135
+Macoupin|113|75792|154|103380|5112|108492
+Madison|130|109720|252|213186|10574|223760
+Marion|107|57668|158|85060|4036|89096
+Marshall|83|94153|118|133415|6270|139685
+Mason|81|69990|110|95326|4738|100064
+Massac|34|48077|42|21955|1056|23011
+McDonough|79|49263|138|86112|4224|90336
+McHenry|104|66422|182|116805|5705|122010
+McLean|508|523838|1861|1918818|93926|2012744
+Menard|32|27946|56|49325|2232|51557
+Mercer|57|32560|75|43686|2096|44782
+Monroe|47|32879|86|60497|3022|63519
+Montgomery|68|51977|82|62944|3109|66053
+Morgan|208|219625|435|459016|22882|481898
+Moultrie|6|2267|6|2466|123|2589
+Ogle|125|97866|299|234291|11082|245373
+Peoria|366|799780|831|1815455|88685|1904140
+Perry|60|54765|137|125412|6202|131614
+Piatt|33|18379|56|31079|1487|32566
+Pike|65|58780|114|103218|5140|108358
+Pope|6|5289|19|16491|762|17253
+Pulaski|16|8810|20|10977|464|11441
+Putnam|19|10694|25|14287|701|14988
+Randolph|64|43052|102|68754|3314|72068
+Richland|53|32117|75|45542|2220|47762
+Rock Island|241|276412|554|636024|31356|667380
+Saline|2|983|5|2240|117|2357
+Sangamon|151|205099|398|540436|25671|566107
+Schuyler|26|13935|28|14827|722|15549
+Scott|45|40358|60|53676|2681|56357
+Shelby|36|42319|67|29306|3965|83271
+Stark|34|21583|47|79677|1484|31161
+St. Clair|326|360824|850|941390|45940|987330
+Stephenson|241|184436|619|473632|23255|496887
+Tazewell|175|137097|263|206331|10172|216503
+Union|25|16878|36|24507|1213|25720
+Vermilion|73|52523|135|96957|4848|101805
+Wabash|46|31475|67|45953|2298|48251
+Warren|64|61379|108|104037|5165|109202
+Washington|48|27387|94|53788|2630|56418
+Wayne|113|41105|386|140250|7012|147262
+White|42|17701|46|19506|934|20440
+Whiteside|142|95963|283|191158|9156|200314
+Will|319|845773|641|493758|21009|514767
+Williamson|2|1265|2|1265|55|1320
+Winnebago|261|263013|770|775625|35485|811110
+Woodford|180|54359|396|119753|5550|125303

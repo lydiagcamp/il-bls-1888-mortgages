@@ -1,0 +1,110 @@
+# Table IX, Mortgages on Personal Property (chattels), 1880: average term and average rate of interest columns. Fifth Biennial Report, IL BLS (1888), pp. lxxviii-lxxix (PDF 85-86).
+# term = average term in months; rate = average rate as a decimal. Values are strings exactly as printed (".08" = .0800; "1." = 1.000).
+# Rows and county labels follow table09_chattels_1880.txt (printed labels; the seven-S-county label shift is fixed in the panel build).
+# src: text = PDF text layer, kept only where it matched BOTH implied checks; image = read from the 600-dpi scan.
+# Implied checks: term = existing_principal / amount x 12; rate = existing_interest / existing_principal.
+# flag = printed value differs from the implied value by more than rounding (tolerance widens for values printed with fewer decimals, e.g. ".08"). Implied values use the principal corrections applied in build_il_panel.py. Printed value is kept; see note.
+county|term|rate|src|flag|note
+The State|13.56|.0796|image||
+Adams|10.43|.0795|text||
+Alexander|7.28|.08|image||
+Bond|9.51|.0795|image|term vs implied 9.841|
+Boone|13.74|.0776|text||
+Brown|11.72|.08|image||
+Bureau|11.63|.0801|text||
+Calhoun|10.18|.0779|text||
+Carroll|14.53|.0778|text||
+Cass|11.07|.0793|image|term vs implied 10.97|rate printed without leading point
+Champaign|11.11|.0792|text||
+Christian|12.53|.0799|image||
+Clark|12.47|.0799|image||
+Clay|11.86|.08|image||
+Clinton|13.24|.0714|image||
+Coles|8.36|.0798|text||
+Cook|14.85|.0799|image||
+Crawford|13.18|.0824|text||
+Cumberland|10.48|.08|image||
+DeKalb|12.78|.0804|image||
+DeWitt|15.60|.0798|image||last rate digit did not print (".079 "); 8 taken from implied .0798
+Douglas|12.72|.0790|image||
+DuPage|17.42|.0769|image||
+Edgar|13.72|.0762|text||
+Edwards|15.29|.0729|image||
+Effingham|10.22|.0763|text||
+Fayette|11.71|.0798|image||
+Ford|10.61|.0774|image||
+Franklin|11.84|.0795|text||
+Fulton|15.05|.0837|text||
+Gallatin|12.41|.08|image||
+Greene|12.46|.0797|image||
+Grundy|13.77|.08|image||
+Hamilton|18.35|.0788|image||
+Hancock|10.62|.0840|text||
+Hardin|10.45|.08|image||
+Henderson|11.66|.0808|text||
+Henry|12.80|.0803|text||
+Iroquois|13.94|.0796|image|rate vs implied 0.0778|
+Jackson|14.54|.08|image||
+Jasper|13.34|.0794|text||
+Jefferson|13.18|.0783|image||
+Jersey|11.82|.08|image||
+Jo Daviess|15.98|.0780|image||
+Johnson|9.87|.0805|text||
+Kane|16.13|.0739|text||
+Kankakee|15.75|.0788|image||
+Kendall|15.53|.0788|text||
+Knox|13.93|.0703|image|rate vs implied 0.0793|
+Lake|15.73|.0694|image||
+LaSalle|13.49|.0794|image|term vs implied 13.43|
+Lawrence|13.83|.0734|text||
+Lee|13.76|.0795|image||
+Livingston|12.27|.0797|text||
+Logan|12.55|.0799|text||
+Macon|12.03|.0810|text||
+Macoupin|11.78|.0797|image||
+Madison|14.49|.0783|text||
+Marion|15.37|.0785|image||
+Marshall|15.51|.0799|image||
+Mason|14.79|.0801|text||
+Massac|11.69|.0757|text||
+McDonough|8.89|.0803|text||
+McHenry|16.41|.0776|text||
+McLean|12.59|.0797|text||
+Menard|11.24|.0796|text||
+Mercer|13.38|.08|image||
+Monroe|14.10|.08|image|term vs implied 15.36|
+Montgomery|15.57|.0794|text||
+Morgan|10.41|.0802|image||
+Moultrie|13.34|.08|image||
+Ogle|12.58|.0799|image|rate vs implied 0.0802|
+Peoria|14.25|.0799|text||
+Perry|12.03|.0811|image||
+Piatt|9.90|.0799|image||
+Pike|10.76|.08|image||
+Pope|11.57|.08|image||
+Pulaski|11.41|.08|image||
+Putnam|13.27|.0788|text||
+Randolph|12.73|.0803|text||
+Richland|13.08|.0787|text||
+Rock Island|15.18|.0790|image||
+St. Clair|11.04|.0785|image||
+Saline|10.75|.0801|text||
+Sangamon|12.73|.0809|text||
+Schuyler|12.63|.08|image||
+Scott|13.63|.0794|text||
+Shelby|13.81|.0811|image||
+Stark|11.33|.0789|text||
+Stephenson|16.67|.0796|text||
+Tazewell|9.60|.0767|text||
+Union|13.86|.0792|text||
+Vermilion|10.22|.0792|image||
+Wabash|10.14|.08|image||
+Warren|13.04|.0793|text||
+Washington|17.50|.0807|text||
+Wayne|16.31|.08|image||
+White|11.67|.0805|text||
+Whiteside|15.19|.08|image||
+Will|14.63|.0779|image||
+Williamson|13.20|.0786|text||
+Winnebago|14.30|.0794|text||
+Woodford|13.36|.0791|image||
