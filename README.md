@@ -8,18 +8,6 @@ This folder uses those checks to find misprints. Clear-cut ones are corrected au
 decided by a person, against the scan, with an LLM's recommendation. Every final value can be rebuilt from the
 transcriptions and the decisions in `data/filled_by_hand/decisions.csv`.
 
-## Authorship and use of AI
-
-- **Design.** The author designed the research, the checks and the decision rules.
-- **Transcriptions.** The tables were transcribed with an LLM (Claude Opus 5.5, Anthropic), which read the figures from
-  high-resolution page images. The author checked a random sample of 100 cells against the scan (step 1).
-- **Decisions.** Everything a person filled in is the author's. This includes every `decision` and `value` in
-  `data/filled_by_hand/decisions.csv`, made against the scan, and every reading in `data/filled_by_hand/spot_check_sample.csv`.
-- **GPT.** GPT-5.2 (OpenAI) only made recommendations. Its answers are kept in separate columns, and the final call
-  on each case was the author's.
-- **Code.** Most of the code was written with Claude Code (Claude Opus 5.5, Anthropic), following the author's
-  instructions. The author reviewed the code and its output.
-
 ## The steps
 
 | Step | File | What it does | Writes |
@@ -70,3 +58,15 @@ transcriptions and the decisions in `data/filled_by_hand/decisions.csv`.
 - Step 3 sends GPT only the cases it has not answered yet. A model's answers can change from one request to the
   next, so the saved answers are the record. With every case answered, step 3 makes no requests, and only then
   does it run without an `OPENROUTER_API_KEY`.
+
+## Authorship and use of AI
+
+- **Design.** The author designed the research, the checks and the decision rules.
+- **Transcriptions.** The tables were transcribed with an LLM (Claude Opus 5.5, Anthropic), which read the figures from
+  high-resolution page images. The author checked a random sample of 100 cells against the scan (step 1).
+- **Decisions.** Everything a person filled in is the author's. This includes every `decision` and `value` in
+  `data/filled_by_hand/decisions.csv`, made against the scan, and every reading in `data/filled_by_hand/spot_check_sample.csv`.
+- **GPT.** GPT-5.2 (OpenAI) only made recommendations. Its answers are kept in separate columns, and the final call
+  on each case was the author's.
+- **Code.** Most of the code was written with Claude Code (Claude Opus 5.5, Anthropic), following the author's
+  instructions. The author reviewed the code and its output.
