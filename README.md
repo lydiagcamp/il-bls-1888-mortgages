@@ -15,7 +15,7 @@ transcriptions and the decisions in `data/filled_by_hand/decisions.csv`.
 | 1 | `code/1_spot_check.ipynb` | Draws 100 random panel cells to read against the scan | `data/filled_by_hand/spot_check_sample.csv` |
 | 2 | `code/2_find_errors.ipynb` | Runs every check, finds the candidate errors, corrects the clear-cut ones and lists the rest for review | `data/filled_by_hand/decisions.csv` |
 | 3 | `code/3_gpt_recommend.py` | Asks GPT-5.2 for a recommendation (keep or correct, and to what) on each review case | `data/generated/gpt_recommendations.csv`, and the GPT columns of `decisions.csv` |
-| 4 | `code/4_build_values.ipynb` | Builds the final values from the printed numbers and the decisions, and lists the Report's footnotes | `data/generated/il_bls_values.csv`, `data/generated/footnotes.csv` |
+| 4 | `code/4_build_values.ipynb` | Builds the final values from the printed numbers and the author's decisions, and lists the Report's footnotes | `data/generated/il_bls_values.csv`, `data/generated/footnotes.csv` |
 
 ## The files
 
@@ -24,7 +24,7 @@ transcriptions and the decisions in `data/filled_by_hand/decisions.csv`.
   page; lines starting with `#` are reading notes, footnotes and checks.
 - `data/report/illinoisbls.pdf`: the scan of the Report (HathiTrust, digitized by Google, public domain:
   <https://hdl.handle.net/2027/mdp.39015005666956>).
-- `data/filled_by_hand/`: what a person filled in. No step overwrites it.
+- `data/filled_by_hand/`: what the author filled in. No step overwrites it.
   - `decisions.csv`: for each review case, `decision` (`correct` or `keep`) and `value` (blank = the proposed
     value). The evidence, the PDF page and GPT's recommendation are in the other columns. This is the only file of
     decisions: no final value differs from the printed one unless an `auto` case or a `correct` row here changes it.
@@ -40,8 +40,7 @@ transcriptions and the decisions in `data/filled_by_hand/decisions.csv`.
 
 ## Results (November 29, 2026)
 
-- **Spot check.** All 100 randomly sampled panel cells match the scan. For Saline 1870 (Table XV), the value is
-  printed on the row labeled "St. Clair" (the S-county label shift), which the build corrects.
+- **Spot check.** All 100 randomly sampled panel cells match the scan. 
 - **Checked cells.** 8,903 of the 9,722 panel cells (91.6%) are covered by at least one check.
 - **Candidate errors.** There are 91 candidate errors, which is 1.02% of the checked cells.
 - **Corrected automatically (35).**
