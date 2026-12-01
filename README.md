@@ -3,9 +3,9 @@
 The Illinois Bureau of Labor Statistics, *Fifth Biennial Report* (1888), prints county tables of the real estate and
 chattel mortgages recorded in 1870, 1880 and 1887, for all 102 Illinois counties. These tables were transcribed
 exactly as printed (`data/transcriptions/`). The Report prints many of its numbers more than once and in ways that must
-agree: rows that add up, counts × average terms, averages computed from totals, comparison tables, State totals.
+agree: rows that add up, multiplications in rows, averages computed from totals, etc.
 This folder uses those checks to find misprints. Clear-cut ones are corrected automatically, and the rest were
-decided by a person, against the scan, with an LLM's recommendation. Every final value can be rebuilt from the
+decided by the author, against the scan, with an LLM's recommendation. Every final value can be rebuilt from the
 transcriptions and the decisions in `data/filled_by_hand/decisions.csv`.
 
 ## The steps
